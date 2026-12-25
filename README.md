@@ -2,13 +2,17 @@
 
 Uniwave Logistics gives clients an English and Vietnamese entry point for shipment lookup, route-based estimates, and freight inquiries. This repository contains the browser-facing portal. Its companion API supplies the shipment and quotation workflows.
 
-![Uniwave Logistics client journey for shipment lookup, route estimates, and freight inquiries](assets/readme/client-journey.webp)
+![Uniwave Logistics English shipment tracking portal as the primary product view paired with a matched Vietnamese route excerpt](assets/readme/portal-maritime-showcase.webp)
 
-_Conceptual illustration of the reviewed Uniwave Logistics client journey._
+_Offline static render from reviewed revision `207dd255`: English shipment lookup (`/en/tracking-shipment`) paired with its matched Vietnamese edition (`/vi/tracking-shipment`) from shared HTML templates. Placeholder order codes only — no live tracking queries were made._
 
 ## Help clients take the next step
 
 The portal serves several moments in a shipment’s life. Before arranging transport, visitors can review services and enter a pickup and delivery location to explore vehicle estimates. A signed-in client can submit a selected option as a quote inquiry. After an order has been recorded, clients can look it up by reference and read the status and milestones returned by the service.
+
+![Uniwave Logistics empty route-based estimate input interface alongside a summary of browser geocoding and server pricing boundaries](assets/readme/portal-tools-preview.webp)
+
+_Empty route-based estimate interface rendered offline. External geocoding and routing calls (`LocationIQ` / `OSRM`) and live quote endpoints are blocked in this capture. Partner logos and restricted documents are excluded._
 
 ## Engineering the browser experience
 
